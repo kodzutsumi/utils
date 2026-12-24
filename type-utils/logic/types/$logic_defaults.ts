@@ -1,0 +1,9 @@
+import type { $AsCondition } from '@kz/type-utils/capabilities';
+
+/**
+ * Represents the default logic capability settings.
+ *
+ * @see {@linkcode $LogicCapabilities} For capability matrix.
+ * @see {@linkcode $AsCondition}
+ */
+export type $LogicDefaults = $AsCondition;

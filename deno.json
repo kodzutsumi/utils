@@ -1,0 +1,109 @@
+{
+  "workspace": [
+    "./type-utils",
+    "./utils",
+    "./utils-fp"
+  ],
+  "importMap": "./import_map.json",
+  "lint": {
+    "rules": {
+      "tags": [
+        "recommended"
+      ],
+      "include": [
+        "ban-untagged-todo",
+        "camelcase",
+        "default-param-last",
+        "eqeqeq",
+        "explicit-function-return-type",
+        "no-throw-literal",
+        "verbatim-module-syntax",
+        "prefer-ascii",
+        "no-undef",
+        "no-sync-fn-in-async-fn",
+        "no-sparse-arrays",
+        "no-self-compare",
+        "no-non-null-assertion",
+        "no-non-null-asserted-optional-chain",
+        "no-external-import",
+        "no-eval",
+        "no-const-assign",
+        "no-boolean-literal-for-arguments",
+        "no-await-in-loop",
+        "guard-for-in",
+        "explicit-module-boundary-types"
+      ]
+    }
+  },
+  "fmt": {
+    "indentWidth": 2,
+    "lineWidth": 80,
+    "proseWrap": "preserve",
+    "useTabs": false,
+    "singleQuote": true,
+    "semiColons": true
+  },
+  "exclude": [
+    ".git",
+    "artifacts"
+  ],
+  "publish": {
+    "include": [
+      "README.md",
+      "LICENSE",
+      "**/*.ts",
+      "deno.json",
+      "deno.lock",
+      "**/*.json"
+    ],
+    "exclude": [
+      "**/*.test.ts"
+    ]
+  },
+  "tasks": {
+    "test": {
+      "description": "Run tests and coverage for all packages and docs",
+      "command": "deno test '**/*.test.ts' '**/*.spec.ts' --allow-all --doc --coverage=./artifacts/coverage --trace-leaks --clean"
+    },
+    "cov": {
+      "description": "Run tests and generate viewable coverage report",
+      "command": "deno task test && deno task cov:html"
+    },
+    "cov:lcov": {
+      "description": "Generate lcov coverage report",
+      "command": "deno coverage --exclude=\"(test|spec)\\.(js|mjs|ts|jsx|tsx)$\" artifacts/coverage/ --lcov --output=artifacts/cov.lcov"
+    },
+    "cov:html": {
+      "description": "Generate HTML coverage report",
+      "command": "deno coverage --exclude=\"(test|spec)\\.(js|mjs|ts|jsx|tsx)$\" artifacts/coverage/ --html"
+    },
+    "lint:code": {
+      "description": "Run code linting",
+      "command": "deno lint --config ./deno.json"
+    },
+    "docs:type-utils": {
+      "description": "Generate documentation for @kz/type-utils",
+      "command": "deno doc --html --lint --output=artifacts/docs/type-utils --name='@kz/type-utils' ./type-utils/*/mod.ts"
+    },
+    "docs:utils": {
+      "description": "Generate documentation for @kz/type-utils",
+      "command": "deno doc --html --lint --output=artifacts/docs/utils --name='@kz/type-utils' ./utils/*/mod.ts"
+    },
+    "docs:utils-fp": {
+      "description": "Generate documentation for @kz/type-utils-fp",
+      "command": "deno doc --html --lint --output=artifacts/docs/utils-fp --name='@kz/type-utils-fp' ./utils-fp/*/mod.ts"
+    },
+    "fmt": {
+      "description": "Format code using deno fmt and validate",
+      "command": "deno fmt && deno fmt --check"
+    },
+    "pre-commit": {
+      "description": "Run pre-commit checks including linting, formatting, testing, coverage, and publishing testing",
+      "command": "deno task lint:code && deno task fmt && deno task cov && deno task publish-test"
+    },
+    "publish-test": {
+      "description": "Run publish test for all packages",
+      "command": "deno publish --dry-run --allow-dirty"
+    }
+  }
+}

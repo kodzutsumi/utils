@@ -1,0 +1,17 @@
+{
+  "name": "@kz/type-utils",
+  "version": "0.0.1",
+  "exports": {
+    "./array": "./array/mod.ts",
+    "./boolean": "./boolean/mod.ts",
+    "./capabilities": "./capabilities/mod.ts",
+    "./function": "./function/mod.ts",
+    "./json": "./json/mod.ts",
+    "./lint": "./lint/mod.ts",
+    "./logic": "./logic/mod.ts",
+    "./nominal": "./nominal/mod.ts",
+    "./numeric": "./numeric/mod.ts",
+    "./object": "./object/mod.ts",
+    "./types": "./types/mod.ts"
+  }
+}
