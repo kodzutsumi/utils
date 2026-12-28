@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "@kz/testing/fw": "jsr:@kz/testing@^0.0.1/fw",
+    "@kz/testing/types": "jsr:@kz/testing@^0.0.1/types"
+  }
+}
