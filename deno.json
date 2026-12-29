@@ -60,49 +60,88 @@
       "**/*.test.ts"
     ]
   },
-  "tasks": {
-    "test": {
-      "description": "Run tests and coverage for all packages and docs",
-      "command": "deno test '**/*.test.ts' '**/*.spec.ts' --allow-all --doc --coverage=./artifacts/coverage --trace-leaks --clean"
-    },
+   "tasks": {
     "cov": {
-      "description": "Run tests and generate viewable coverage report",
-      "command": "deno task test && deno task cov:html"
+      "description": "Run all coverage tasks",
+      "dependencies": [
+        "x-cov:gen",
+        "x-cov:view"
+      ]
     },
-    "cov:lcov": {
-      "description": "Generate lcov coverage report",
-      "command": "deno coverage --exclude=\"(test|spec)\\.(js|mjs|ts|jsx|tsx)$\" artifacts/coverage/ --lcov --output=artifacts/cov.lcov"
+    "lint": {
+      "description": "Run all linters",
+      "dependencies": [
+        "x-lint:code",
+        "x-lint:exports",
+        "x-lint:copyright"
+      ]
     },
-    "cov:html": {
-      "description": "Generate HTML coverage report",
-      "command": "deno coverage --exclude=\"(test|spec)\\.(js|mjs|ts|jsx|tsx)$\" artifacts/coverage/ --html"
+    "docs": {
+      "description": "Generate documentation",
+      "dependencies": [
+        "x-docs:type-utils",
+        "x-docs:utils",
+        "x-docs:utils-fp"
+      ]
     },
-    "lint:code": {
-      "description": "Run code linting",
-      "command": "deno lint --config ./deno.json"
+    "test": {
+      "description": "Run tests and coverage including docs",
+      "command": "deno test '**/*.ts' --allow-all --doc --coverage=./artifacts/coverage --trace-leaks --clean"
     },
-    "docs:type-utils": {
-      "description": "Generate documentation for @kz/type-utils",
-      "command": "deno doc --html --lint --output=artifacts/docs/type-utils --name='@kz/type-utils' ./type-utils/*/mod.ts"
-    },
-    "docs:utils": {
-      "description": "Generate documentation for @kz/type-utils",
-      "command": "deno doc --html --lint --output=artifacts/docs/utils --name='@kz/type-utils' ./utils/*/mod.ts"
-    },
-    "docs:utils-fp": {
-      "description": "Generate documentation for @kz/type-utils-fp",
-      "command": "deno doc --html --lint --output=artifacts/docs/utils-fp --name='@kz/type-utils-fp' ./utils-fp/*/mod.ts"
+    "checks": {
+      "description": "Run all checks",
+      "command": "deno task test && deno task lint && deno task fmt && deno task cov"
     },
     "fmt": {
-      "description": "Format code using deno fmt and validate",
+      "description": "Run formatter",
       "command": "deno fmt && deno fmt --check"
     },
     "pre-commit": {
-      "description": "Run pre-commit checks including linting, formatting, testing, coverage, and publishing testing",
-      "command": "deno task lint:code && deno task fmt && deno task cov && deno task publish-test"
+      "description": "Run pre-commit checks.",
+      "command": "deno task checks && deno task docs && deno task x-publish-test"
     },
-    "publish-test": {
-      "description": "Run publish test for all packages",
+    "x-cov:gen": {
+      "description": "DEPENDENCY! Generate lcov coverage report",
+      "command": "deno task x-cov:analyze --lcov --output=artifacts/cov.lcov"
+    },
+    "x-cov:view": {
+      "description": "DEPENDENCY! View coverage report in HTML",
+      "command": "deno task x-cov:analyze --html"
+    },
+    "x-cov:analyze": {
+      "description": "DEPENDENCY! Analyze code coverage",
+      "command": "deno coverage --exclude=\"(test|spec)\\.(js|mjs|ts|jsx|tsx)$\" artifacts/coverage/"
+    },
+    "x-lint:code": {
+      "description": "DEPENDENCY! Lint code",
+      "command": "deno lint --config ./deno.json"
+    },
+    "x-lint:exports": {
+      "description": "DEPENDENCY! Lint export statements",
+      "command": "deno run --allow-read ./.build/export_star_check.ts"
+    },
+    "x-lint:copyright": {
+      "description": "DEPENDENCY! Lint copyright headers",
+      "command": "deno run --allow-write=. --allow-read=. jsr:@cknight/copyright-checker/updater config.json"
+    },
+    "x-lint:clean": {
+      "description": "DEPENDENCY! Clean linting artifacts",
+      "command": "deno run --allow-read --allow-write ./.build/clean_files.ts"
+    },
+    "x-docs:type-utils": {
+      "description": "DEPENDENCY! Generate documentation for type-utils package",
+      "command": "deno doc --html --lint --output=artifacts/docs --name='@kz/type-utils' ./type-utils/*/mod.ts"
+    },
+    "x-docs:utils": {
+      "description": "DEPENDENCY! Generate documentation for utils package",
+      "command": "deno doc --html --lint --output=artifacts/docs --name='@kz/utils' ./utils/*/mod.ts"
+    },
+    "x-docs:utils-fp": {
+      "description": "DEPENDENCY! Generate documentation for utils-fp package",
+      "command": "deno doc --html --lint --output=artifacts/docs --name='@kz/utils-fp' ./utils-fp/*/mod.ts"
+    },
+    "x-publish-test": {
+      "description": "DEPENDENCY! Run publish test.",
       "command": "deno publish --dry-run --allow-dirty"
     }
   }

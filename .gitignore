@@ -2,6 +2,7 @@ docs/
 test-dir/
 deno.lock
 cov.lcov
+artifacts/
 coverage/
 .DS_Store
 .idea
