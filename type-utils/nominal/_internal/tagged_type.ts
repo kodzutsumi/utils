@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { TaggedSymbolType } from './constants.ts';
 import type { _Nominal } from './_nominal.ts';
 

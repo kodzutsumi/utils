@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $UseDistributedKeyString } from './$constants.ts';
 
 /**
@@ -15,17 +16,20 @@ import type { $UseDistributedKeyString } from './$constants.ts';
  *   $AsUnified,
  *   $UseDistributed,
  * } from '@kz/type-utils/capabilities';
- * 
+ *
  * const IS_TRUE = true;
- * 
+ *
+ * type $Capabilities = $UseDistributed;
+ * type $Defaults = $AsUnified;
+ *
  * type Extends<
  *   Type,
  *   TargetType,
- *   $Settings extends $UseDistributed = $AsUnified,
+ *   $Settings extends $Capabilities = $Defaults,
  * > = $Settings extends $AsDistributed
  *   ? Type extends TargetType ? true : false
  *   : [Type] extends [TargetType] ? true : false;
- * 
+ *
  * // Strict comparison
  * assertTypeIs<
  *   Extends<string | boolean, string | number>,
@@ -35,7 +39,7 @@ import type { $UseDistributedKeyString } from './$constants.ts';
  *   Extends<string, string | number>,
  *   true
  * >(IS_TRUE);
- * 
+ *
  * // Loose comparison
  * assertTypeIs<
  *   Extends<string | boolean, string | number, $AsDistributed>,

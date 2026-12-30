@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $ConditionOf } from '@kz/type-utils/capabilities';
 
 import type { ResolveExtends } from './resolve_extends.ts';

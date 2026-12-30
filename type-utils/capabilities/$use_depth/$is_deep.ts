@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $AsCondition, $UseCondition } from '../$use_condition/mod.ts';
 import type { $GetUseElse } from '../$use_else/mod.ts';
 import type { $GetUseThen } from '../$use_then/mod.ts';

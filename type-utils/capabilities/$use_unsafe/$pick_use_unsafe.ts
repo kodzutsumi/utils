@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseUnsafe } from './$get_use_unsafe.ts';
 import type { $UseUnsafe } from './$use_unsafe.ts';
 

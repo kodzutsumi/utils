@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { _UnionKeyOf } from './_union_key_of.ts';
 import type { TaggedSymbolType } from './constants.ts';
 

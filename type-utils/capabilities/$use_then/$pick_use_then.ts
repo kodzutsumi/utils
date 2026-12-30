@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseThen } from './$get_use_then.ts';
 import type { $UseThen } from './$use_then.ts';
 

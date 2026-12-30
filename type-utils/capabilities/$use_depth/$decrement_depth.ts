@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $AsDeep } from './$as_deep.ts';
 import type { $AsShallow } from './$as_shallow.ts';
 import type { $UseDepthKey } from './$constants.ts';

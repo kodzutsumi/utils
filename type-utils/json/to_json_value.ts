@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { TypedArray } from '@kz/type-utils/array';
 import type { AnyInfinity } from '@kz/type-utils/numeric';
 import type { EmptyRegister, StringKeyedRegister } from '@kz/type-utils/object';
@@ -12,9 +13,15 @@ import type {
 import type { JsonSerializable } from './json_serializable.ts';
 import type { JsonValue } from './json_value.ts';
 
-type AnyType = Any<'i11n#json_value'>;
-
-export type ToJsonValue<Type> = IsAny<Type, $AsStrict> extends true ? AnyType
+/**
+ * Converts a TypeScript type into its corresponding JSON value type.
+ *
+ * @template Type - The type to be converted.
+ * @returns The corresponding JSON value type for the given TypeScript type.
+ */
+// deno-doc-ignore private-type-ref
+export type ToJsonValue<Type> = IsAny<Type, $AsStrict> extends true
+  ? Any<'i11n#json_value'>
   : Type extends AnyInfinity ? null
   : Type extends JsonSerializable<infer U>
     ? (() => U) extends () => JsonValue ? U

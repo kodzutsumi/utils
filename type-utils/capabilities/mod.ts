@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * > [!NOTE]
  * > This is a types-only sub-module.

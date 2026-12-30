@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * A capability supporting explicitly null settings.
  *

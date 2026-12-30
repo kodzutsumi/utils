@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseExcluded } from './$get_use_excluded.ts';
 import type { $UseExcluded } from './$use_excluded.ts';
 

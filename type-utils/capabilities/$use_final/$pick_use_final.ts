@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseFinal } from './$get_use_final.ts';
 import type { $UseFinal } from './$use_final.ts';
 

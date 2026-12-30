@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * //TODO(@ebntly) Add module documentation
  * @module

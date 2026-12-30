@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * The depth gauge for the {@linkcode $UseDepth} capability.
  *

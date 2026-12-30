@@ -1,6 +1,5 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * Represents a value that can be either `null` or `undefined`.
- *
- * @example //TODO(@ebntly) Add example
  */
 export type Nil = null | undefined;

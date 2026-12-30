@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { StructSymbolType } from './_internal/mod.ts';
 import type { Tagged } from './tagged.ts';
 

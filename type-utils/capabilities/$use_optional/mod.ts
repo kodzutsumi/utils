@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export { type $UseOptionalKey, $UseOptionalKeyString } from './$constants.ts';
 export type { $UseOptional } from './$use_optional.ts';
 export type { $AsRequired } from './$as_required.ts';

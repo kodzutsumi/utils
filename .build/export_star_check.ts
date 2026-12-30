@@ -50,11 +50,11 @@ async function main(args: string[]): Promise<void> {
       const line = lines[i];
       const match = line.match(REGEX_EXPORT_STAR);
 
-      if (!match) { continue; }
+      if (!match) continue;
 
       const [_, from] = match;
 
-      if (!from) { continue; }
+      if (!from) continue;
 
       if (from.endsWith('mod.ts')) {
         continue;

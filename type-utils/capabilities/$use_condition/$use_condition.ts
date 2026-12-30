@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $AsLoose, $AsStrict, $UseStrict } from '../$use_strict/mod.ts';
 import type { $PickUseThen, $Then, $UseThen } from '../$use_then/mod.ts';
 import type { $Else, $PickUseElse, $UseElse } from '../$use_else/mod.ts';

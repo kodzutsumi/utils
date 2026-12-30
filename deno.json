@@ -60,7 +60,7 @@
       "**/*.test.ts"
     ]
   },
-   "tasks": {
+  "tasks": {
     "cov": {
       "description": "Run all coverage tasks",
       "dependencies": [

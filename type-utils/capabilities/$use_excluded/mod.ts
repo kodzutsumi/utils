@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export { type $UseExcludedKey, $UseExcludedKeyString } from './$constants.ts';
 export type { $UseExcluded } from './$use_excluded.ts';
 export type { $AsIncluded } from './$as_included.ts';

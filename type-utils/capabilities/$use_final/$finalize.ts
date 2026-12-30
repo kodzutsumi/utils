@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $AsFinal } from './$as_final.ts';
 import type { $AsRunoff } from './$as_runoff.ts';
 import type { $UseFinal } from './$use_final.ts';

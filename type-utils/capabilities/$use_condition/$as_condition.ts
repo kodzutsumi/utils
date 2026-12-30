@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $ConditionOf } from './$condition_of.ts';
 
 /**

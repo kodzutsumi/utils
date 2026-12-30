@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { Widen } from '@kz/type-utils/types';
 import type { TaggedType } from './_internal/mod.ts';
 

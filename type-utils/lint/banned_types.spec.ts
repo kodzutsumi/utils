@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 // deno-lint-ignore-file no-explicit-any ban-types
 
 import { createInputs, TestFixture, TestNames } from '@kz/testing/fw';

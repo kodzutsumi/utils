@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export { type $UseImmutableKey, $UseImmutableKeyString } from './$constants.ts';
 export type { $UseImmutable } from './$use_immutable.ts';
 export type { $AsMutable } from './$as_mutable.ts';

@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $LogicCapabilities } from './$logic_capabilities.ts';
 import type { $LogicDefaults } from './$logic_defaults.ts';
 

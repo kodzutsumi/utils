@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * Represents the result of a conditional type resolution based on a boolean operand.
  *

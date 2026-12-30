@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export { type $UseUnsafeKey, $UseUnsafeKeyString } from './$constants.ts';
 export type { $UseUnsafe } from './$use_unsafe.ts';
 export type { $AsSafe } from './$as_safe.ts';

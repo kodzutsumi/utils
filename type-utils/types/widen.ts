@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type {
   $AsShallow,
   $ConditionOf,
@@ -20,6 +21,7 @@ import type { WidenType } from './_internal/mod.ts';
  *
  * @template Type - The type to be widened.
  * @template $Settings - The capability settings.
+ * @returns The widened type according to the specified `$Settings`.
  */
 export type Widen<Type, $Settings extends $UseDepth = $AsShallow> = Extends<
   Type,

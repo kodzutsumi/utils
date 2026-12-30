@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type {
   $AsShallow,
   $ConditionOf,
@@ -47,6 +48,7 @@ import type { Extends } from './extends.ts';
  *
  * @template Type - The type to be cleaned.
  * @template $Settings - The capability settings.
+ * @returns The cleaned type according to the specified `$Settings`.
  *
  * @see {@linkcode $UseDepth}
  */

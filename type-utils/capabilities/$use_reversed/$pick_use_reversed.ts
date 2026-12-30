@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseReversed } from './$get_use_reversed.ts';
 import type { $UseReversed } from './$use_reversed.ts';
 

@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export { type $UseInvertedKey, $UseInvertedKeyString } from './$constants.ts';
 export type { $UseInverted } from './$use_inverted.ts';
 export type { $AsInitial } from './$as_initial.ts';

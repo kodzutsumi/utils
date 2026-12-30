@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $LogicCapabilities, $LogicDefaults } from '@kz/type-utils/logic';
 import type {
   $AsDistributed,
@@ -79,6 +80,7 @@ import type { ResolveExtends } from './_internal/mod.ts';
  * @template Type - The type to check.
  * @template SuperType - The super type to check against.
  * @template $Settings - The capability settings.
+ * @returns The `$Then` type result if `Type` extends `SuperType` according to the specified `$Settings`, otherwise the `$Else` type result.
  *
  * @see {@linkcode $LogicCapabilities} For the logic capability matrix.
  * @see {@linkcode $UseReversed}

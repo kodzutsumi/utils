@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $DepthLevel } from './$depth_level.ts';
 import type { $UseDepth } from './$use_depth.ts';
 

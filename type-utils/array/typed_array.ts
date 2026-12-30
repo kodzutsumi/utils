@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * Represents all possible typed array types in JavaScript/TypeScript.
  */

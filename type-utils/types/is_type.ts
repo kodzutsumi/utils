@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type {
   $LogicCapabilities,
   $LogicDefaults,
@@ -25,7 +26,7 @@ import type { IsType as _IsType } from './_internal/mod.ts';
  * @template TargetType - The type to check against.
  * @template Type - The type being checked.
  * @template Settings - A combination of capabilities that determine the behavior of the check (default is `DefaultSettings`).
- * @returns `true` if the check passes based on the specified settings, otherwise `false` or a boolean result depending on safety settings.
+ * @returns The `$Then` type result if `Type` matches `TargetType` according to the specified `Settings`, otherwise the `$Else` type result.
  */
 export type IsType<
   Type,

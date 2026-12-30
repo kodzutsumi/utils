@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $ConditionOf } from '@kz/type-utils/capabilities';
 import type { TaggedSymbolType } from './constants.ts';
 import type { TaggedType } from './tagged_type.ts';

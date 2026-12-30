@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export type { Branded } from './branded.ts';
 export type { Flavored } from './flavored.ts';
 export type {

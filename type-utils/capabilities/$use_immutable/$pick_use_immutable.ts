@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseImmutable } from './$get_use_immutable.ts';
 import type { $UseImmutable } from './$use_immutable.ts';
 

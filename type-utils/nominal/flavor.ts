@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { Flavored } from './_internal/mod.ts';
 
 /**

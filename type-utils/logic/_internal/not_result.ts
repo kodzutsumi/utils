@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { ToBoolean } from '@kz/type-utils/boolean';
 import type { $AsInverted } from '@kz/type-utils/capabilities';
 

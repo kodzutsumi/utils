@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseDistributed } from './$get_use_distributed.ts';
 import type { $UseDistributed } from './$use_distributed.ts';
 

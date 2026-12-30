@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * Maps combinations of boolean operands to their corresponding logical XOR results.
  *

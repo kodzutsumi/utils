@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $UseFinal } from '@kz/type-utils/capabilities';
 
 import type { _OperandString } from './_operand_string.ts';

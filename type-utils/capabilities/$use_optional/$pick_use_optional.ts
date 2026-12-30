@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseOptional } from './$get_use_optional.ts';
 import type { $UseOptional } from './$use_optional.ts';
 

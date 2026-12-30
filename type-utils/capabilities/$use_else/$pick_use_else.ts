@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseElse } from './$get_use_else.ts';
 import type { $UseElse } from './$use_else.ts';
 

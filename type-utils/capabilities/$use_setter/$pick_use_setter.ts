@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { $GetUseSetter } from './$get_use_setter.ts';
 import type { $UseSetter } from './$use_setter.ts';
 

@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export { type $UseDepthKey, $UseDepthKeyString } from './$constants.ts';
 export type { $AsDeep } from './$as_deep.ts';
 export type { $AsShallow } from './$as_shallow.ts';

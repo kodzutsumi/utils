@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 export { type $UseFinalKey, $UseFinalKeyString } from './$constants.ts';
 export type { $UseFinal } from './$use_final.ts';
 export type { $AsTrueFinal } from './$as_true_final.ts';

@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 /**
  * Converts a boolean type operand into its corresponding string representation.
  *
