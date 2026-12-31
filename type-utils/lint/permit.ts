@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import type { BannedTypes } from './banned_types.ts';
 import type { PermitBannedType } from './_internal/mod.ts';
 

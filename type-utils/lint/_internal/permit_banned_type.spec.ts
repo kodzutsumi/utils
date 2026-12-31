@@ -1,3 +1,4 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
 import { createInputs, Should, TestFixture, TestNames } from '@kz/testing/fw';
 import { assertTypeIs } from '@kz/testing/types';
 

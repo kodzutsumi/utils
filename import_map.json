@@ -1,6 +1,7 @@
 {
   "imports": {
-    "@kz/testing/fw": "jsr:@kz/testing@^0.0.1/fw",
-    "@kz/testing/types": "jsr:@kz/testing@^0.0.1/types"
+    "@std/assert": "jsr:@std/assert@^1.0.19",
+    "@kz/testing/fw": "jsr:@kz/testing@^0.0.3/fw",
+    "@kz/testing/types": "jsr:@kz/testing@^0.0.3/types"
   }
 }

@@ -1,0 +1,10 @@
+// Copyright 2020-2026 integereleven. All rights reserved. MIT license.
+/**
+ * The capability setting key for the {@linkcode $UseUnsafe} capability.
+ */
+export const $UseUnsafeKeyString = '@i11n/kz#$UseUnsafe';
+
+/**
+ * The capability setting key type for the {@linkcode $UseUnsafe} capability.
+ */
+export type $UseUnsafeKey = typeof $UseUnsafeKeyString;
